@@ -1,0 +1,134 @@
+12:09:47.522 [main] INFO  testCases.AccountRegistrationTest - Test Start
+12:09:50.293 [main] INFO  testCases.AccountRegistrationTest - Test End
+12:10:50.480 [main] INFO  testCases.AccountRegistrationTest - Test Start
+12:10:52.846 [main] INFO  testCases.AccountRegistrationTest - Test End
+13:01:58.087 [main] INFO  testCases.AccountRegistrationTest - Test Start
+13:02:00.780 [main] INFO  testCases.AccountRegistrationTest - Test End
+13:04:12.537 [TestNG-tests-1] INFO  testCases.AccountRegistrationTest - Test Start
+13:04:15.118 [TestNG-tests-2] INFO  testCases.AccountRegistrationTest - Test Start
+13:04:15.642 [TestNG-tests-1] INFO  testCases.AccountRegistrationTest - Test End
+13:04:17.603 [TestNG-tests-2] INFO  testCases.AccountRegistrationTest - Test End
+13:04:30.238 [TestNG-tests-1] INFO  testCases.AccountRegistrationTest - Test Start
+13:04:32.943 [TestNG-tests-1] INFO  testCases.AccountRegistrationTest - Test End
+13:49:37.655 [TestNG-tests-2] INFO  testCases.AccountRegistrationTest - Test Start
+13:49:37.655 [TestNG-tests-1] INFO  testCases.AccountRegistrationTest - Test Start
+13:49:41.299 [TestNG-tests-1] INFO  testCases.AccountRegistrationTest - Test End
+13:49:41.337 [TestNG-tests-2] INFO  testCases.AccountRegistrationTest - Test End
+13:49:46.877 [TestNG-tests-1] INFO  testCases.AccountRegistrationTest - Test Start
+13:49:48.755 [TestNG-tests-1] INFO  testCases.AccountRegistrationTest - Test End
+13:25:59.105 [main] INFO  testCases.LoginTest - **** Starting TC_002_LoginTest ****
+13:25:59.255 [main] INFO  testCases.LoginTest - Clicked on My Account link
+13:25:59.539 [main] INFO  testCases.LoginTest - Clicked on Login link
+13:25:59.541 [main] INFO  testCases.LoginTest - Entering valid email and password from config file
+13:25:59.572 [main] ERROR testCases.LoginTest - Test failed due to an exception: Keys to send should be a not null CharSequence
+13:28:52.756 [main] INFO  testCases.LoginTest - **** Starting TC_002_LoginTest ****
+13:28:52.907 [main] INFO  testCases.LoginTest - Clicked on My Account link
+13:28:53.173 [main] INFO  testCases.LoginTest - Clicked on Login link
+13:28:53.174 [main] INFO  testCases.LoginTest - Entering valid email and password from config file
+13:28:58.412 [main] ERROR testCases.LoginTest - Test failed due to an exception: no such element: Unable to locate element: {"method":"xpath","selector":"//button[normalize-space()='Login']"}
+  (Session info: chrome=146.0.7680.178)
+For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#nosuchelementexception
+Build info: version: '4.41.0', revision: '9fc754f'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '11.0.17'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [269f26ff808eae9a13b1dc36fb7eb1e0, findElement {value=//button[normalize-space()='Login'], using=xpath}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 146.0.7680.178, chrome: {chromedriverVersion: 146.0.7680.165 (4b989da09e1..., userDataDir: C:\Users\DELL\AppData\Local...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:58054}, goog:processID: 31520, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:58054/devtoo..., se:cdpVersion: 146.0.7680.178, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 269f26ff808eae9a13b1dc36fb7eb1e0
+13:31:33.431 [main] INFO  testCases.LoginTest - **** Starting TC_002_LoginTest ****
+13:31:33.564 [main] INFO  testCases.LoginTest - Clicked on My Account link
+13:31:33.825 [main] INFO  testCases.LoginTest - Clicked on Login link
+13:31:33.826 [main] INFO  testCases.LoginTest - Entering valid email and password from config file
+13:31:39.058 [main] ERROR testCases.LoginTest - Test failed due to an exception: no such element: Unable to locate element: {"method":"xpath","selector":"//button[normalize-space()='Login']"}
+  (Session info: chrome=146.0.7680.178)
+For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#nosuchelementexception
+Build info: version: '4.41.0', revision: '9fc754f'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '11.0.17'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [ddf3dfddb02fec5d0ededf213b942991, findElement {value=//button[normalize-space()='Login'], using=xpath}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 146.0.7680.178, chrome: {chromedriverVersion: 146.0.7680.165 (4b989da09e1..., userDataDir: C:\Users\DELL\AppData\Local...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:63260}, goog:processID: 16328, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:63260/devtoo..., se:cdpVersion: 146.0.7680.178, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: ddf3dfddb02fec5d0ededf213b942991
+13:35:12.532 [main] INFO  testCases.LoginTest - **** Starting TC_002_LoginTest ****
+13:35:12.699 [main] INFO  testCases.LoginTest - Clicked on My Account link
+13:35:12.951 [main] INFO  testCases.LoginTest - Clicked on Login link
+13:35:12.952 [main] INFO  testCases.LoginTest - Entering valid email and password from config file
+13:35:14.542 [main] INFO  testCases.LoginTest - Clicked Login button
+13:35:14.584 [main] INFO  testCases.LoginTest - Validating My Account page existence
+13:35:14.586 [main] INFO  testCases.LoginTest - **** Finished TC_002_LoginTest ****
+14:33:52.438 [main] INFO  testCases.LoginDDT - **** Starting LoginDDT ****
+14:33:54.226 [main] INFO  testCases.LoginDDT - **** Finished LoginDDT ****
+14:33:54.235 [main] INFO  testCases.LoginDDT - **** Starting LoginDDT ****
+14:33:56.053 [main] INFO  testCases.LoginDDT - **** Starting LoginDDT ****
+14:33:57.824 [main] INFO  testCases.LoginDDT - **** Starting LoginDDT ****
+14:34:04.297 [main] INFO  testCases.LoginDDT - **** Finished LoginDDT ****
+14:34:04.297 [main] INFO  testCases.LoginDDT - **** Starting LoginDDT ****
+14:34:07.248 [main] INFO  testCases.LoginDDT - **** Finished LoginDDT ****
+14:36:36.259 [main] INFO  testCases.LoginDDT - **** Starting LoginDDT ****
+14:36:38.219 [main] INFO  testCases.LoginDDT - **** Finished LoginDDT ****
+14:36:38.230 [main] INFO  testCases.LoginDDT - **** Starting LoginDDT ****
+14:36:39.908 [main] INFO  testCases.LoginDDT - **** Finished LoginDDT ****
+14:36:39.910 [main] INFO  testCases.LoginDDT - **** Starting LoginDDT ****
+14:36:41.630 [main] INFO  testCases.LoginDDT - **** Starting LoginDDT ****
+14:36:47.864 [main] INFO  testCases.LoginDDT - **** Finished LoginDDT ****
+14:36:47.864 [main] INFO  testCases.LoginDDT - **** Starting LoginDDT ****
+14:36:49.511 [main] INFO  testCases.LoginDDT - **** Finished LoginDDT ****
+15:02:21.240 [main] INFO  testCases.LoginDDT - **** Starting LoginDDT ****
+15:02:23.877 [main] INFO  testCases.LoginDDT - **** Finished LoginDDT ****
+15:02:23.886 [main] INFO  testCases.LoginDDT - **** Starting LoginDDT ****
+15:02:25.572 [main] INFO  testCases.LoginDDT - **** Finished LoginDDT ****
+15:02:25.578 [main] INFO  testCases.LoginDDT - **** Starting LoginDDT ****
+15:02:31.944 [main] INFO  testCases.LoginDDT - **** Starting LoginDDT ****
+15:02:37.722 [main] INFO  testCases.LoginDDT - **** Finished LoginDDT ****
+15:02:37.722 [main] INFO  testCases.LoginDDT - **** Starting LoginDDT ****
+15:02:39.347 [main] INFO  testCases.LoginDDT - **** Finished LoginDDT ****
+15:04:24.121 [main] INFO  testCases.LoginDDT - **** Starting LoginDDT ****
+15:04:26.379 [main] INFO  testCases.LoginDDT - **** Finished LoginDDT ****
+15:04:26.389 [main] INFO  testCases.LoginDDT - **** Starting LoginDDT ****
+15:04:28.052 [main] INFO  testCases.LoginDDT - **** Finished LoginDDT ****
+15:04:28.056 [main] INFO  testCases.LoginDDT - **** Starting LoginDDT ****
+15:04:34.334 [main] INFO  testCases.LoginDDT - **** Finished LoginDDT ****
+15:04:34.349 [main] INFO  testCases.LoginDDT - **** Starting LoginDDT ****
+15:04:39.922 [main] INFO  testCases.LoginDDT - **** Finished LoginDDT ****
+15:04:39.924 [main] INFO  testCases.LoginDDT - **** Starting LoginDDT ****
+15:04:41.456 [main] INFO  testCases.LoginDDT - **** Finished LoginDDT ****
+09:46:21.341 [main] INFO  testCases.AccountRegistrationTest - Test Start
+09:46:24.235 [main] INFO  testCases.AccountRegistrationTest - Test End
+10:53:25.286 [main] INFO  testCases.LoginDDT - **** Starting LoginDDT ****
+10:53:28.184 [main] INFO  testCases.LoginDDT - **** Finished LoginDDT ****
+10:53:28.204 [main] INFO  testCases.LoginDDT - **** Starting LoginDDT ****
+10:53:30.944 [main] INFO  testCases.LoginDDT - **** Finished LoginDDT ****
+10:53:30.947 [main] INFO  testCases.LoginDDT - **** Starting LoginDDT ****
+10:53:36.724 [main] INFO  testCases.LoginDDT - **** Finished LoginDDT ****
+10:53:36.740 [main] INFO  testCases.LoginDDT - **** Starting LoginDDT ****
+10:53:42.414 [main] INFO  testCases.LoginDDT - **** Finished LoginDDT ****
+10:53:42.429 [main] INFO  testCases.LoginDDT - **** Starting LoginDDT ****
+10:53:46.546 [main] INFO  testCases.LoginDDT - **** Finished LoginDDT ****
+10:58:49.421 [main] INFO  testCases.AccountRegistrationTest - Test Start
+10:58:52.037 [main] INFO  testCases.AccountRegistrationTest - Test End
+11:00:09.629 [main] INFO  testCases.AccountRegistrationTest - Test Start
+11:00:14.219 [main] INFO  testCases.AccountRegistrationTest - Test End
+11:04:21.425 [main] INFO  testCases.LoginTest - **** Starting LoginTest ****
+11:04:21.666 [main] INFO  testCases.LoginTest - Clicked on My Account link
+11:04:22.069 [main] INFO  testCases.LoginTest - Clicked on Login link
+11:04:22.070 [main] INFO  testCases.LoginTest - Entering valid email and password from config file
+11:04:22.433 [main] INFO  testCases.LoginTest - Clicked Login button
+11:04:28.328 [main] INFO  testCases.LoginTest - Validating My Account page existence
+13:29:36.756 [main] INFO  testCases.LoginDDT - **** Starting LoginDDT ****
+13:29:45.061 [main] INFO  testCases.LoginDDT - **** Finished LoginDDT ****
+13:29:45.061 [main] INFO  testCases.LoginDDT - **** Starting LoginDDT ****
+13:29:48.317 [main] INFO  testCases.LoginDDT - **** Finished LoginDDT ****
+13:29:48.319 [main] INFO  testCases.LoginDDT - **** Starting LoginDDT ****
+13:29:55.472 [main] INFO  testCases.LoginDDT - **** Finished LoginDDT ****
+13:29:55.472 [main] INFO  testCases.LoginDDT - **** Starting LoginDDT ****
+13:30:02.875 [main] INFO  testCases.LoginDDT - **** Finished LoginDDT ****
+13:30:02.875 [main] INFO  testCases.LoginDDT - **** Starting LoginDDT ****
+13:30:06.620 [main] INFO  testCases.LoginDDT - **** Finished LoginDDT ****
+14:02:58.738 [main] INFO  testCases.LoginDDT - **** Starting LoginDDT ****
+14:03:01.277 [main] INFO  testCases.LoginDDT - **** Finished LoginDDT ****
+14:03:01.282 [main] INFO  testCases.LoginDDT - **** Starting LoginDDT ****
+14:03:03.271 [main] INFO  testCases.LoginDDT - **** Finished LoginDDT ****
+14:03:03.273 [main] INFO  testCases.LoginDDT - **** Starting LoginDDT ****
+14:03:09.676 [main] INFO  testCases.LoginDDT - **** Finished LoginDDT ****
+14:03:09.676 [main] INFO  testCases.LoginDDT - **** Starting LoginDDT ****
+14:03:15.229 [main] INFO  testCases.LoginDDT - **** Finished LoginDDT ****
+14:03:15.229 [main] INFO  testCases.LoginDDT - **** Starting LoginDDT ****
+14:03:17.625 [main] INFO  testCases.LoginDDT - **** Finished LoginDDT ****
